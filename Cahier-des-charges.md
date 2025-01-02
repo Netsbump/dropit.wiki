@@ -23,15 +23,16 @@ Le public cible sont les membres de mon club d'haltérophilie, les athlètes et 
 - [X] Définition de la cible et des besoins
 - [X] Définition des objectifs globaux des acteurs via diagramme UML
 - [X] Identification des interactions entre les différents cas d'usages
-- [x] Définition d'un glossaire des domaines du système
-- [ ] Conception et modélisation de la base de donnée
+- [X] Définition d'un glossaire des domaines du système
+- [X] Conception et modélisation de la base de donnée
 - [X] Schéma d'architecture de l'application
-- [ ] Bootstrap du projet (dépôts git, client, api, bdd) 
-- [ ] Dev CRUD feature d'exercice
-- [ ] Wireframes
-- [ ] Dev Client Web App (en cours)
-- [ ] Dev Back Api et BDD 
+- [X] Bootstrap du projet (dépôts git, client, api, bdd) 
+- [/] Dev CRUD main feature (exercices)
+- [ ] Wireframes & Maquettes
+- [ ] Dev Api et BDD 
+- [ ] Dev Client Web App (Back office)
 - [ ] Schéma du deploiement de l'application
+- [ ] Diagramme de séquence complet sur une feature 
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
@@ -319,32 +320,34 @@ Disponibles sur le notion du projet : url
 ## Intégration des Technologies 
 - Front-End : React, TypeScript, TanStack (Query + Router), Shadcn + Tailwind
 - Back-End : Nest.js + MikroORM
-- Base de Données : PostgreSQL.
+- Base de Données : PostgreSQL
+- Packages: Ts-Rest, Zod
 - Recherche: Typesense
 - Cache: Redis
-- CI/CD : Docker, Docker Compose, GitHub Actions.
+- CI/CD : Docker, Docker Compose, GitHub Actions
 - Gestion de projet : Notion
-- Qualité du Code : Biome, SonarQube.
+- Qualité du Code : Biome, SonarQube, Husky
 - Monorepo: Turborepo
 
 ## Back-End : Nest.js
-  - Intégration des Design Patterns : Utilisation de modèles tels que Repository, Unit of Work, Singleton, et Factory pour structurer le code de manière efficace et maintenable.
-  - API et Logique Métier : Développement de l'API (REST ou GraphQL) en Nest.js.
+  - Intégration des Design Patterns : Utilisation de modèles tels que Repository, Unit of Work, Singleton, et Factory pour structurer le code de manière efficace et maintenable. Montrer des exemples et savoir expliquer les concepts.
+  - API et Logique Métier : Développement de l'API (REST ou GraphQL) en Nest.js. Expliquer pourquoi REST. 
 
 ## Front-end Wep App : React Typescript
 
-  - Interface Utilisateur: Construction des vues en React, en utilisant des composants pour un design réactif et accessible.
-  - Accessibilité : RGAA 
+  - Construction des vues en React avec Typescript.
+  - Accessibilité : RGAA => via React Aria ou Shadcn qui s'appuie sur ...? (je sais plus)
 
 ## Sécurité
 
   - Sécurité : Assurer la sécurité des données utilisateur et des communications entre le client et le serveur. Définition des méthodes et outils utilisés pour sécuriser l'application dans la documentation.
-  - Authentification / Autorisation : Intégration d'un systeme robuste d'authentification et d'autorisation
+  - Authentification / Autorisation : Intégration d'un systeme robuste d'authentification et d'autorisation.
+  - Lister les principales attaques et les parades éventuellement mises en place.
 
 ## Performance
 
   - Techniques et outils utilisés pour le profiling et l'optimisation des performances.
-  - Approches pour assurer des temps de réponse rapides et une utilisation efficace des ressources.
+  - Approches pour assurer des temps de réponse rapides et une utilisation efficace des ressources. (Queues, Mise en cache via Redis, Microservices, Load Balancing, Api Gateway => Faire un schema)
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
@@ -358,7 +361,7 @@ Disponibles sur le notion du projet : url
 ## Outils de Test
 - Tests Unitaires : Vitest/React Testing Library pour les composants Front-End.
 - Tests d'Intégration : Vérification de l'interaction entre différents modules et services.
-- Tests E2E : Utilisation Playwright pour simuler des scénarios utilisateur complets
+- Tests E2E : Utilisation Playwright pour simuler des scénarios utilisateur complets.
 
 <p align="right">(<a href="#wiki-top">retour en haut</a>)</p>
 
@@ -370,21 +373,19 @@ Disponibles sur le notion du projet : url
   - CI/CD : Mise en place d'un pipeline d'intégration continue et de déploiement continu avec GitHub Actions.
   - Stratégies de Déploiement : Déployer l'application sur des plateformes cloud telles que Heroku, Vercel ou Netlify.
 
-## Environnements de Staging et Production : 
+## Environnements de Staging : 
 
-  - Définition : L'environnement de staging, ou de préproduction, est une réplique exacte de l'environnement de production. Il est utilisé pour tester, les mises à jour ou les nouvelles fonctionnalités dans des conditions presque identiques à celles de l'environnement de production.
-  - Objectif : Le but principal est de valider le logiciel dans un environnement qui simule étroitement le monde réel ou la production. Cela permet de détecter et de corriger les bugs, les problèmes de performance ou tout autre problème avant que le logiciel ne soit déployé en production.
-  - Tests : Les tests dans l'environnement de staging peuvent inclure des tests d'intégration, des tests de charge et de performance, et des tests d'acceptation utilisateur.
+Les tests dans l'environnement de staging peuvent inclure des tests d'intégration, des tests de charge et de performance, et des tests d'acceptation utilisateur. 
 
 ## Monitoring et Logging : 
 
-  - [ ] Systèmes de monitoring et de logging mis en place.
-  - [ ] Stratégies pour surveiller la santé de l'application et détecter rapidement les problèmes.
+  - [ ] Systèmes de monitoring et de logging mis en place. (Sentry)
+  - [ ] Stratégies pour surveiller la santé de l'application et détecter rapidement les problèmes. (Alertes mails/SMS)
 
 - Backups et Restauration
 
   - [ ] Planification des sauvegardes de données.
-  - [ ] Procédures de restauration en cas de défaillance.
+  - [ ] Procédures de restauration en cas de défaillance. (Secure emergency truc)
 
 
 Checklist : Transformer les éléments de monitoring et de backups en une checklist pour faciliter le suivi.
